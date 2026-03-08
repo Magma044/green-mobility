@@ -1,0 +1,35 @@
+[
+  {
+    "id": "0d046a17-af69-4195-bdb6-7f86bdcd1f22",
+    "nome": "fe",
+    "cognome": "fe",
+    "dataNascita": "2026-03-01",
+    "tipo": "trimestrale",
+    "zona": "Extra-Urbana",
+    "studente": true,
+    "prezzo": 90,
+    "dataAbbonamento": "2026-03-08T19:32:30.508Z"
+  },
+  {
+    "id": "97e52fc4-83be-4388-aaaf-5fdf422a282f",
+    "nome": "ew",
+    "cognome": "fw",
+    "dataNascita": "2020-03-08",
+    "tipo": "annuale",
+    "zona": "Extra-Urbana",
+    "studente": true,
+    "prezzo": 315,
+    "dataAbbonamento": "2026-03-08T19:34:42.048Z"
+  },
+  {
+    "id": "e172f42e-c3f9-4411-81a4-ff8bf6e9f93e",
+    "nome": "gewg",
+    "cognome": "erwg",
+    "dataNascita": "2026-03-16",
+    "tipo": "mensile",
+    "zona": "Urbana",
+    "studente": true,
+    "prezzo": 30,
+    "dataAbbonamento": "2026-03-08T19:35:01.079Z"
+  }
+]

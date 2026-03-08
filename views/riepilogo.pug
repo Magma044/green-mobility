@@ -1,0 +1,29 @@
+doctype html
+html(lang="it")
+  head
+    meta(charset="UTF-8")
+    title Riepilogo Abbonamento - Green Mobility
+    link(rel="stylesheet", href="/style.css")
+  body
+    h1 Conferma Sottoscrizione
+
+    if isCompleanno
+      div(style="background-color: #d4edda; color: #155724; padding: 15px; border-radius: 5px; margin-bottom: 20px;")
+        strong 🎂 Buon compleanno! Green Mobility ti fa gli auguri.
+
+    section
+      h2 Dati Utente
+      p Nome: #{utente.nome} #{utente.cognome}
+      p Età: #{eta} anni
+      
+    section
+      h2 Dettaglio Piano
+      ul
+        li Tipologia: #{utente.tipo.toUpperCase()}
+        li Zona: #{utente.zona}
+        li Prezzo Finale: € #{utente.prezzo.toFixed(2)}
+      
+    hr
+    a(href="/") Torna alla Home
+    br
+    a(href="/dashboard") Vai alla Dashboard Statistiche

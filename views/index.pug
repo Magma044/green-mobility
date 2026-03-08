@@ -1,0 +1,48 @@
+doctype html
+html(lang="it")
+  head
+    meta(charset="UTF-8")
+    title Iscrizione Green Mobility
+    link(rel="stylesheet", href="/style.css")
+  body
+    h1 Portale Abbonamenti "Green Mobility"
+    p Inserisci i tuoi dati per calcolare il preventivo e sottoscrivere l'abbonamento.
+
+    form(action="/sottoscrivi", method="POST")
+      div
+        label(for="nome") Nome:
+        input(type="text", name="nome", id="nome")
+      
+      div
+        label(for="cognome") Cognome:
+        input(type="text", name="cognome", id="cognome")
+      
+      div
+        label(for="dataNascita") Data di Nascita:
+        input(type="date", name="dataNascita", id="dataNascita", required)
+      
+      div
+        label(for="tipo") Tipo Abbonamento:
+        select(name="tipo", id="tipo")
+          option(value="mensile") Mensile (40€)
+          option(value="trimestrale") Trimestrale (100€)
+          option(value="annuale") Annuale (350€)
+      
+      div
+        label Zona di Copertura:
+        input(type="radio", name="zona", value="Urbana", checked) 
+        span Urbana
+        input(type="radio", name="zona", value="Extra-Urbana") 
+        span Extra-urbana (+20%)
+      
+      div
+        label
+          input(type="checkbox", name="isStudente") 
+          | Sono uno studente (Sconto 25%)
+      
+      div
+        label
+          input(type="checkbox", name="privacy") 
+          | Accetto l'informativa sulla privacy (obbligatorio)
+      
+      button(type="submit") Calcola e Sottoscrivi

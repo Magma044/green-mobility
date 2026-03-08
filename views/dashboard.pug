@@ -1,0 +1,22 @@
+doctype html
+html(lang="it")
+  head
+    meta(charset="UTF-8")
+    title Dashboard Statistiche - Green Mobility
+    link(rel="stylesheet", href="/style.css")
+  body
+    h1 Dashboard Statistiche Ecologiche
+
+    div.stats-container
+      section
+        h2 Impatto Ambientale (Distribuzione Zone)
+        ul
+          li Urbani: #{percentualeUrbani}%
+          li Extra-Urbani: #{percentualeExtraurbani}%
+      
+      section
+        h2 Statistiche Generali
+        p Totale abbonamenti emessi: #{totaleAbbonamenti || 0}
+
+    hr
+    a(href="/") Registra un nuovo abbonamento
